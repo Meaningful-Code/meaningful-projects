@@ -332,6 +332,12 @@ To be accepted, the project needs to align with the following criteria:
   - **Description**: Free, open source mental health communication web app to share experiences with loved ones
   - **Website URL**: http://www.if-me.org/
 
+- **[impact-connect-in/open-intern-portal](https://github.com/impact-connect-in/open-intern-portal)**:
+
+  - **Categories**: education
+  - **Description**: A free internship portal for nonprofits, colleges and schools. Interns apply and log daily work, colleges review, and admins issue certificates. Runs as a WordPress plugin or as a standalone page. Login by email code. Started by Santosh at Impact Connect.
+  - **Website URL**: https://impact-connect.in
+
 - **[inaturalist/INaturalistIOS](https://github.com/inaturalist/INaturalistIOS)**:
 
   - **Categories**: environment
