@@ -332,6 +332,30 @@ To be accepted, the project needs to align with the following criteria:
   - **Description**: Free, open source mental health communication web app to share experiences with loved ones
   - **Website URL**: http://www.if-me.org/
 
+- **[impact-connect-in/galpu-voice-finder](https://github.com/impact-connect-in/galpu-voice-finder)**:
+
+  - **Categories**: society
+  - **Description**: Ask by voice, in your language: hear the best grants and fellowships for your nonprofit. Free prototype (MIT). Started by Santosh at Impact Connect.
+  - **Website URL**: https://impact-connect.in
+
+- **[impact-connect-in/nonprofit-donations-wp](https://github.com/impact-connect-in/nonprofit-donations-wp)**:
+
+  - **Categories**: society
+  - **Description**: Free WordPress plugin for Indian nonprofits: donations by UPI straight to the NGO bank account, no middleman or cut (GPL-2.0). Started by Santosh at Impact Connect.
+  - **Website URL**: https://impact-connect.in
+
+- **[impact-connect-in/nonprofit-forms-wp](https://github.com/impact-connect-in/nonprofit-forms-wp)**:
+
+  - **Categories**: society
+  - **Description**: Simple, spam-free enquiry, volunteer and beneficiary forms for nonprofits, no CAPTCHA or outside trackers (GPL-2.0). Started by Santosh at Impact Connect.
+  - **Website URL**: https://impact-connect.in
+
+- **[impact-connect-in/nonprofit-seva](https://github.com/impact-connect-in/nonprofit-seva)**:
+
+  - **Categories**: society
+  - **Description**: Free WordPress theme for NGO websites: donate, transparency and volunteer pages, works with no plugins (GPL-2.0). Started by Santosh at Impact Connect.
+  - **Website URL**: https://impact-connect.in
+
 - **[inaturalist/INaturalistIOS](https://github.com/inaturalist/INaturalistIOS)**:
 
   - **Categories**: environment
